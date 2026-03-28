@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CRAZY TOWN — Die verrückteste Stadt, die es nicht gibt.</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* === PAGE-SPECIFIC: HOME === */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 120px clamp(16px,4vw,48px) 80px;
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse 80% 60% at 50% 40%, rgba(255,225,0,0.05) 0%, transparent 70%),
+        radial-gradient(ellipse 50% 50% at 80% 20%, rgba(233,30,99,0.03) 0%, transparent 60%),
+        #080808;
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(72px, 18vw, 180px);
+      line-height: 0.88;
+      letter-spacing: 0.02em;
+    }
+
+    .hero-title .yellow { color: var(--ct-yellow); }
+    .hero-title .white { text-shadow: 0 0 120px rgba(255,225,0,0.1); }
+
+    .hero-sub {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: clamp(16px, 2.5vw, 22px);
+      color: rgba(255,255,255,0.4);
+      max-width: 520px;
+      margin-top: 32px;
+      line-height: 1.5;
+    }
+
+    .hero-buttons {
+      margin-top: 44px;
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    /* Welten Grid */
+    .worlds-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2px;
+    }
+
+    .world-borsiggrill { background: linear-gradient(135deg, #FF6F00, #E65100); }
+    .world-knuede      { background: linear-gradient(135deg, #546E7A, #37474F); }
+    .world-voegele     { background: linear-gradient(135deg, #BF360C, #870000); }
+    .world-graefin     { background: linear-gradient(135deg, #6A1B9A, #4A148C); }
+
+    .world-borsiggrill.live:hover { box-shadow: 0 16px 48px rgba(255,111,0,0.2); }
+
+    /* Cast Grid */
+    .cast-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 1px;
+    }
+
+    /* Quote */
+    .quote-section {
+      padding: clamp(80px,12vw,180px) clamp(16px,4vw,48px);
+      text-align: center;
+    }
+
+    .quote-text {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: clamp(22px, 4vw, 38px);
+      color: rgba(255,255,255,0.6);
+      max-width: 680px;
+      margin: 0 auto;
+      line-height: 1.35;
+    }
+
+    .quote-attr {
+      font-family: var(--font-body);
+      font-size: 11px;
+      color: rgba(255,255,255,0.15);
+      margin-top: 24px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    /* Wimmelbild teaser */
+    .wimmelbild-section {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .wimmelbild-section img {
+      width: 100%;
+      display: block;
+      opacity: 0.4;
+      transition: opacity 0.5s;
+    }
+
+    .wimmelbild-section:hover img {
+      opacity: 0.6;
+    }
+
+    .wimmelbild-overlay {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(180deg, rgba(8,8,8,0.6) 0%, rgba(8,8,8,0.8) 100%);
+    }
+
+    .wimmelbild-overlay-text {
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ============================================
+       NAVIGATION
+       ============================================ -->
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="nav-logo-text">CRAZY TOWN</span>
+        <span class="nav-logo-sub">est. ~2001</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="borsiggrill.html">Borsig Grill</a></li>
+      </ul>
+      <button class="nav-burger" aria-label="Menü">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav-mobile">
+    <a href="index.html">Home</a>
+    <a href="borsiggrill.html">Borsig Grill</a>
+  </div>
+
+
+  <!-- ============================================
+       HERO
+       ============================================ -->
+  <section class="hero">
+    <div class="grid-overlay"></div>
+
+    <div class="reveal">
+      <div class="section-label" style="margin-bottom: 28px; opacity: 0.8;">
+        Eine Comedy-Serie, die leider nie gedreht wurde
+      </div>
+    </div>
+
+    <div class="reveal reveal-delay-1">
+      <h1 class="hero-title">
+        <span class="yellow">CRAZY</span><br>
+        <span class="white">TOWN</span>
+      </h1>
+    </div>
+
+    <div class="reveal reveal-delay-2">
+      <p class="hero-sub">
+        Korrupte Bratfett-Lieferanten. Grenzdebile Bestatter-Metzger.
+        Die beste Bar-Dame Kölns. Und eine Gräfin mit Raffaello-Vibes.
+      </p>
+    </div>
+
+    <div class="reveal reveal-delay-3">
+      <div class="hero-buttons">
+        <a href="borsiggrill.html" class="btn btn-primary">Borsig Grill betreten</a>
+        <span class="btn btn-ghost">Weitere Welten — bald</span>
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <div class="scroll-hint-pill">
+        <div class="scroll-hint-dot"></div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================
+       WELTEN
+       ============================================ -->
+  <section class="section-pad container">
+    <div class="reveal">
+      <div class="section-label">Die Schauplätze</div>
+      <h2 class="headline-display" style="font-size: clamp(40px,7vw,72px); margin-bottom: 48px;">
+        VIER WELTEN.<br>
+        <span class="headline-serif" style="color: rgba(255,255,255,0.3); font-size: 0.55em;">
+          Eine verrückter als die andere.
+        </span>
+      </h2>
+    </div>
+
+    <div class="worlds-grid">
+      <a href="borsiggrill.html" class="world-card world-borsiggrill live reveal reveal-delay-1">
+        <div class="world-card-title">Borsig Grill</div>
+        <div class="world-card-tagline">Echter Geschmack dank Bratfett Becker™</div>
+        <div class="world-card-cta">→ Reingehen</div>
+      </a>
+
+      <div class="world-card world-knuede reveal reveal-delay-2">
+        <div class="world-card-badge">Coming Soon</div>
+        <div class="world-card-title">Bestattungshaus &amp; Metzgerei Knüde</div>
+        <div class="world-card-tagline">Von der Theke direkt zum letzten Geleit</div>
+      </div>
+
+      <div class="world-card world-voegele reveal reveal-delay-3">
+        <div class="world-card-badge">Coming Soon</div>
+        <div class="world-card-title">Dr. Vögele Land- &amp; Baumaschinen</div>
+        <div class="world-card-tagline">Total korrupt seit 1971</div>
+      </div>
+
+      <div class="world-card world-graefin reveal reveal-delay-4">
+        <div class="world-card-badge">Coming Soon</div>
+        <div class="world-card-title">Villa Erdendörfer</div>
+        <div class="world-card-tagline">Wo die Praline noch gereicht wird</div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================
+       WIMMELBILD TEASER
+       ============================================ -->
+  <section class="wimmelbild-section reveal">
+    <img src="images/wimmelbild.jpeg" alt="Crazy Town Wimmelbild">
+    <div class="wimmelbild-overlay">
+      <div class="wimmelbild-overlay-text">
+        <div class="section-label">Das Universum</div>
+        <h2 class="headline-display" style="font-size: clamp(28px,5vw,48px);">
+          EIN WIMMELBILD<br>VOLLER WAHNSINN.
+        </h2>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================
+       CAST
+       ============================================ -->
+  <section class="section-pad section-border container">
+    <div class="reveal">
+      <div class="section-label">Die Besetzung</div>
+      <h2 class="headline-display" style="font-size: clamp(40px,7vw,72px); margin-bottom: 48px;">
+        DAS ENSEMBLE.
+      </h2>
+    </div>
+
+    <div class="cast-grid">
+      <div class="cast-card reveal" style="border-left: 3px solid #E91E63;">
+        <div class="cast-card-name">Ute Kollack</div>
+        <div class="cast-card-role">Inhaberin · Borsig Grill</div>
+      </div>
+      <div class="cast-card reveal reveal-delay-1" style="border-left: 3px solid #FF9800;">
+        <div class="cast-card-name">Babsi Pesch</div>
+        <div class="cast-card-role">Angestellte &amp; Ex-Bardame</div>
+      </div>
+      <div class="cast-card reveal reveal-delay-2" style="border-left: 3px solid #00BCD4;">
+        <div class="cast-card-name">Jessica Sabrina Pesch</div>
+        <div class="cast-card-role">Bauchtänzerin &amp; Tochter</div>
+      </div>
+      <div class="cast-card reveal reveal-delay-3" style="border-left: 3px solid #795548;">
+        <div class="cast-card-name">Bratfett Becker</div>
+        <div class="cast-card-role">Korrupter Bratfett-Lieferant</div>
+      </div>
+      <div class="cast-card reveal" style="border-left: 3px solid #607D8B;">
+        <div class="cast-card-name">Dieter Knüde</div>
+        <div class="cast-card-role">Bestatter &amp; Metzger in Personalunion</div>
+      </div>
+      <div class="cast-card reveal reveal-delay-1" style="border-left: 3px solid #F44336;">
+        <div class="cast-card-name">Dr. Adolf Vögele</div>
+        <div class="cast-card-role">Baumaschinen-Despot</div>
+      </div>
+      <div class="cast-card reveal reveal-delay-2" style="border-left: 3px solid #3F51B5;">
+        <div class="cast-card-name">Renate Vötzke</div>
+        <div class="cast-card-role">Leidgeprüfte Sekretärin</div>
+      </div>
+      <div class="cast-card reveal reveal-delay-3" style="border-left: 3px solid #9C27B0;">
+        <div class="cast-card-name">Gräfin Marianne Erdendörfer</div>
+        <div class="cast-card-role">Die mit dem weißen Hut</div>
+      </div>
+      <div class="cast-card reveal reveal-delay-4" style="border-left: 3px solid #FF5722;">
+        <div class="cast-card-name">Betty Rommel</div>
+        <div class="cast-card-role">103 Jahre · Unverwüstlich</div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================
+       QUOTE
+       ============================================ -->
+  <section class="quote-section section-border reveal">
+    <blockquote class="quote-text">
+      „Das taugt doch für eine Comedy-Central-Serie — oder meinst du nicht?"
+    </blockquote>
+    <div class="quote-attr">— Der Gründer, beim Pitchen an sich selbst</div>
+  </section>
+
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <div class="footer-brand">CRAZY TOWN</div>
+          <div class="footer-sub">100% frei erfunden · ~25 Jahre im Kopf · 0 Episoden gedreht</div>
+        </div>
+        <div class="footer-sub">Alle Figuren und Handlungen sind frei erfunden.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="shared.js"></script>
+</body>
+</html>

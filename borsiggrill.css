@@ -1,0 +1,673 @@
+/* ============================================
+   BORSIG GRILL — Retro 2002 Jimdo Stylesheet
+   borsiggrill.css — only used on borsiggrill.html
+   ============================================ */
+
+/* Override body for retro page */
+body {
+  background: #D4D0C0;
+}
+
+/* Override nav for warm tint on scroll */
+.site-nav.scrolled {
+  background: rgba(40, 20, 0, 0.95);
+  border-bottom-color: rgba(255, 150, 0, 0.15);
+}
+
+/* ============================================
+   RETRO WRAPPER
+   ============================================ */
+.retro-wrapper {
+  padding-top: var(--nav-height);
+  font-family: 'Comic Sans MS', 'Chalkboard SE', cursive;
+  color: #000080;
+  min-height: 100vh;
+}
+
+.retro-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 8px;
+}
+
+/* ============================================
+   HEADER
+   ============================================ */
+.retro-header {
+  background: #FF6600;
+  border: 3px ridge #CC6600;
+  margin-top: 8px;
+}
+
+.retro-marquee-bar {
+  background: #000;
+  padding: 5px 0;
+  overflow: hidden;
+  border-bottom: 2px solid #CC6600;
+}
+
+.retro-marquee-text {
+  color: #00FF00;
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  font-weight: bold;
+  white-space: nowrap;
+  animation: retroMarquee 22s linear infinite;
+}
+
+@keyframes retroMarquee {
+  0%   { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+.retro-header-inner {
+  padding: 16px 20px;
+  text-align: center;
+}
+
+.retro-header-pre {
+  font-size: 13px;
+  color: #FFFF00;
+  font-family: 'Times New Roman', serif;
+}
+
+.retro-header-title {
+  font-family: 'Impact', 'Arial Black', sans-serif;
+  font-size: clamp(36px, 9vw, 56px);
+  color: #FFFF00;
+  text-shadow: 3px 3px 0 #8B0000, -1px -1px 0 #000;
+  margin: 6px 0;
+  letter-spacing: 2px;
+}
+
+.retro-header-address {
+  font-size: 13px;
+  color: #FFF;
+}
+
+.retro-header-slogan {
+  font-size: 12px;
+  color: #FFCCCC;
+  font-style: italic;
+  margin-top: 4px;
+}
+
+/* ============================================
+   BODY
+   ============================================ */
+.retro-body {
+  border: 2px ridge #808080;
+  border-top: none;
+  background: #FFFFCC;
+}
+
+/* ============================================
+   WHATSAPP BANNER
+   ============================================ */
+.retro-banner {
+  background: #CC0000;
+  border: 3px ridge #990000;
+  margin: 12px 16px;
+  padding: 12px 16px;
+  text-align: center;
+  animation: bannerPulse 1.4s infinite;
+}
+
+@keyframes bannerPulse {
+  0%, 100% { background-color: #CC0000; }
+  50%      { background-color: #FF0000; }
+}
+
+.retro-banner-title {
+  font-family: 'Impact', sans-serif;
+  font-size: 20px;
+  color: #FFFF00;
+  text-shadow: 2px 2px 0 #000;
+}
+
+.retro-banner-text {
+  font-size: 12px;
+  color: #FFF;
+  margin-top: 6px;
+}
+
+.retro-btn {
+  font-family: 'Comic Sans MS', cursive;
+  font-size: 13px;
+  padding: 5px 18px;
+  margin-top: 8px;
+  background: linear-gradient(180deg, #FFCC00, #FF9900);
+  border: 2px outset #CC9900;
+  cursor: pointer;
+  color: #000;
+  border-radius: 0;
+}
+
+.retro-btn:hover {
+  background: linear-gradient(180deg, #FFD633, #FFAA00);
+}
+
+.retro-wa-details {
+  margin-top: 10px;
+  padding: 10px;
+  background: #FFFFCC;
+  border: 2px inset #999;
+  text-align: left;
+  font-size: 12px;
+  color: #333;
+}
+
+/* ============================================
+   BLINK / CONSTRUCTION
+   ============================================ */
+.retro-blink {
+  animation: retroBlink 1s step-end infinite;
+}
+
+@keyframes retroBlink {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: 0; }
+}
+
+.retro-construction {
+  text-align: center;
+  margin: 6px 16px;
+  padding: 5px;
+  border-top: 1px dashed #000080;
+  border-bottom: 1px dashed #000080;
+  font-family: 'Times New Roman', serif;
+  font-size: 12px;
+  color: #FF0000;
+  animation: retroPulse 1.5s infinite;
+}
+
+@keyframes retroPulse {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: 0.4; }
+}
+
+/* ============================================
+   TABLE LAYOUT
+   ============================================ */
+.retro-layout {
+  width: calc(100% - 32px);
+  margin: 12px 16px;
+  border-collapse: collapse;
+  border: 2px ridge #808080;
+}
+
+/* ============================================
+   SIDEBAR
+   ============================================ */
+.retro-sidebar {
+  width: 170px;
+  vertical-align: top;
+  background: #FFE4B5;
+  border: 2px ridge #808080;
+}
+
+.retro-sidebar-header {
+  background: #FF6600;
+  padding: 8px;
+  text-align: center;
+  border-bottom: 2px ridge #808080;
+  color: #FFF;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.retro-nav-link {
+  display: block;
+  padding: 5px 10px;
+  border-bottom: 1px dotted #CCC;
+  font-size: 12px;
+  color: #0000FF;
+  text-decoration: underline;
+}
+
+.retro-nav-link:hover {
+  background: #FFF3D0;
+}
+
+/* Counter */
+.retro-counter-box {
+  margin: 10px;
+  border: 2px inset #808080;
+  background: #FFF;
+  padding: 8px 6px;
+  text-align: center;
+  font-size: 10px;
+}
+
+.retro-counter-label {
+  font-weight: bold;
+  margin-bottom: 4px;
+  color: #000;
+}
+
+.retro-counter-number {
+  font-family: 'Courier New', monospace;
+  font-size: 18px;
+  font-weight: bold;
+  color: #006600;
+  background: #000;
+  display: inline-block;
+  padding: 3px 10px;
+  letter-spacing: 3px;
+}
+
+.retro-counter-since {
+  margin-top: 4px;
+  font-style: italic;
+  color: #666;
+}
+
+/* Partner box */
+.retro-partner-box {
+  margin: 8px 10px;
+  border: 1px solid #999;
+  background: #FFF;
+  padding: 6px;
+  text-align: center;
+}
+
+.retro-partner-label {
+  font-weight: bold;
+  font-size: 10px;
+  color: #FF0000;
+}
+
+.retro-partner-img {
+  width: 100%;
+  margin: 6px 0;
+  border: 1px solid #CCC;
+}
+
+.retro-partner-name {
+  font-family: 'Impact', sans-serif;
+  font-size: 15px;
+  color: #333;
+  margin-top: 4px;
+}
+
+.retro-partner-slogan {
+  font-size: 9px;
+  color: #999;
+  font-style: italic;
+}
+
+/* Webring */
+.retro-webring {
+  margin: 8px 10px;
+  padding: 6px;
+  border: 1px dashed #999;
+  text-align: center;
+  font-size: 9px;
+  color: #666;
+}
+
+.retro-webring-nav {
+  margin-top: 3px;
+}
+
+.retro-link {
+  color: #0000FF;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* ============================================
+   MAIN CONTENT AREA
+   ============================================ */
+.retro-main {
+  vertical-align: top;
+  padding: 12px 16px;
+  background: #FFFFCC;
+}
+
+/* Section headers */
+.retro-section-head {
+  border-bottom: 2px solid #FF6600;
+  margin: 24px 0 12px;
+  padding-bottom: 4px;
+  font-family: 'Times New Roman', serif;
+  font-size: 22px;
+  color: #FF6600;
+}
+
+.retro-section-head:first-child {
+  margin-top: 0;
+}
+
+/* Team */
+.retro-team-grid {
+  margin-bottom: 12px;
+}
+
+.retro-team-card {
+  border: 3px ridge #808080;
+  background: #FFF;
+  padding: 8px;
+  text-align: center;
+}
+
+.retro-team-img {
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+  border: 1px solid #999;
+}
+
+.retro-team-name {
+  font-size: 16px;
+  font-weight: bold;
+  color: #000080;
+  margin-top: 8px;
+}
+
+.retro-team-desc {
+  font-size: 12px;
+  color: #555;
+  font-style: italic;
+  margin-top: 2px;
+}
+
+/* Fun fact with image */
+.retro-funfact {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  border: 2px ridge #808080;
+  background: #FFF8F0;
+  padding: 10px;
+  margin-bottom: 12px;
+  font-size: 12px;
+}
+
+.retro-funfact-img {
+  width: 100px;
+  min-width: 100px;
+  border: 2px ridge #808080;
+}
+
+/* Warning */
+.retro-warning {
+  background: #FFE4E4;
+  border: 2px dashed #FF0000;
+  padding: 8px 12px;
+  margin-bottom: 12px;
+  font-size: 12px;
+}
+
+/* Jessica */
+.retro-jessica-row {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.retro-jessica-img {
+  max-width: 280px;
+  margin: 0 auto;
+  border: 3px ridge #808080;
+}
+
+.retro-jessica-caption {
+  font-size: 11px;
+  color: #555;
+  font-style: italic;
+  margin-top: 4px;
+}
+
+/* Menu table */
+.retro-menu {
+  width: 100%;
+  border-collapse: collapse;
+  border: 2px ridge #808080;
+  margin-bottom: 16px;
+  font-size: 13px;
+}
+
+.retro-menu thead tr {
+  background: #FF6600;
+}
+
+.retro-menu th {
+  padding: 6px 10px;
+  color: #FFF;
+  border: 1px solid #CC6600;
+  font-family: 'Comic Sans MS', cursive;
+}
+
+.retro-menu th:last-child {
+  text-align: right;
+  width: 80px;
+}
+
+.retro-menu td {
+  padding: 5px 10px;
+  border: 1px solid #DDD;
+}
+
+.retro-menu td:last-child {
+  text-align: right;
+  font-weight: bold;
+}
+
+.retro-menu tbody tr:nth-child(even) {
+  background: #FFFFF0;
+}
+
+.retro-menu tbody tr:nth-child(odd) {
+  background: #FFF8DC;
+}
+
+/* Rindling */
+.retro-rindling {
+  border: 3px double #FF0000;
+  background: linear-gradient(180deg, #FFFF99, #FFCC00);
+  padding: 14px;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.retro-rindling-img {
+  max-width: 320px;
+  margin: 0 auto 10px;
+  border: 2px ridge #808080;
+}
+
+.retro-rindling-title {
+  font-family: 'Impact', sans-serif;
+  font-size: 26px;
+  color: #CC0000;
+  text-shadow: 1px 1px 0 #FFE100;
+}
+
+.retro-rindling-sub {
+  font-size: 13px;
+  font-style: italic;
+  color: #333;
+  margin: 6px 0;
+}
+
+.retro-rindling-desc {
+  font-size: 12px;
+  color: #555;
+}
+
+.retro-rindling-price {
+  margin-top: 8px;
+  font-size: 11px;
+  color: #FF0000;
+  font-weight: bold;
+}
+
+/* Press clipping */
+.retro-clipping {
+  background: #F5F0E0;
+  border: 1px solid #C4B990;
+  padding: 12px;
+  margin-bottom: 12px;
+  transform: rotate(-0.5deg);
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.12);
+}
+
+.retro-clipping-source {
+  font-family: 'Times New Roman', serif;
+  font-style: italic;
+  font-size: 11px;
+  color: #8B7355;
+  margin-bottom: 4px;
+}
+
+.retro-clipping-headline {
+  font-family: 'Times New Roman', serif;
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+}
+
+.retro-clipping-note {
+  font-size: 11px;
+  color: #666;
+  font-style: italic;
+  margin-top: 4px;
+}
+
+.retro-clipping-img {
+  width: 100%;
+  max-width: 350px;
+  display: block;
+  margin: 0 auto;
+  border: 1px solid #C4B990;
+}
+
+/* Papagei */
+.retro-papagei {
+  background: #E8FFE8;
+  border: 2px ridge #66CC66;
+  padding: 10px 14px;
+  margin-bottom: 16px;
+  font-size: 12px;
+}
+
+.retro-green { color: #006600; }
+.retro-muted { color: #999; font-size: 11px; }
+
+/* Gallery */
+.retro-gallery {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.retro-gallery-item {
+  flex: 1 1 180px;
+  border: 3px ridge #808080;
+  background: #FFF;
+  padding: 6px;
+  text-align: center;
+}
+
+.retro-gallery-item img {
+  width: 100%;
+  border: 1px solid #CCC;
+}
+
+.retro-gallery-caption {
+  font-size: 10px;
+  color: #666;
+  margin-top: 4px;
+  font-style: italic;
+}
+
+/* Guestbook */
+.retro-gb-entry {
+  border: 1px solid #CCC;
+  background: #FAFAFA;
+  padding: 8px 10px;
+  margin-bottom: 5px;
+  font-size: 12px;
+}
+
+.retro-gb-alt {
+  background: #FFF8F0;
+}
+
+.retro-gb-meta {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 3px;
+}
+
+.retro-gb-date {
+  color: #999;
+  font-size: 10px;
+}
+
+/* ============================================
+   RETRO FOOTER
+   ============================================ */
+.retro-footer {
+  background: #000;
+  padding: 12px 16px;
+  text-align: center;
+  font-size: 11px;
+  color: #00FF00;
+  font-family: 'Courier New', monospace;
+}
+
+.retro-footer-sub {
+  margin-top: 4px;
+  color: #555;
+}
+
+/* Meta link */
+.retro-meta-link {
+  text-align: center;
+  margin: 16px 0 48px;
+  font-family: var(--font-body);
+  font-size: 10px;
+  color: rgba(0,0,128,0.3);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.retro-meta-link a {
+  color: rgba(0,0,128,0.5);
+  text-decoration: underline;
+}
+
+/* ============================================
+   RESPONSIVE — keep retro but usable on mobile
+   ============================================ */
+@media (max-width: 640px) {
+  .retro-layout {
+    display: block;
+    width: calc(100% - 16px);
+    margin: 8px;
+  }
+
+  .retro-sidebar {
+    display: none; /* hide sidebar on mobile, content is accessible via scrolling */
+  }
+
+  .retro-main {
+    display: block;
+    padding: 10px;
+  }
+
+  .retro-funfact {
+    flex-direction: column;
+  }
+
+  .retro-funfact-img {
+    width: 100%;
+    max-width: 200px;
+  }
+
+  .retro-gallery {
+    flex-direction: column;
+  }
+}

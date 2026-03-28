@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Borsig Grill — Echter Geschmack dank Bratfett Becker™</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="borsiggrill.css">
+</head>
+<body>
+
+  <!-- ============================================
+       NAVIGATION (Crazy Town meta-nav, stays dark)
+       ============================================ -->
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="nav-logo-text">CRAZY TOWN</span>
+        <span class="nav-logo-sub">est. ~2001</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="borsiggrill.html">Borsig Grill</a></li>
+      </ul>
+      <button class="nav-burger" aria-label="Menü">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav-mobile">
+    <a href="index.html">Home</a>
+    <a href="borsiggrill.html">Borsig Grill</a>
+  </div>
+
+
+  <!-- ============================================
+       RETRO PAGE STARTS HERE
+       ============================================ -->
+  <div class="retro-wrapper">
+    <div class="retro-container">
+
+      <!-- HEADER -->
+      <div class="retro-header">
+        <div class="retro-marquee-bar">
+          <div class="retro-marquee-text">
+            ★★★ WILLKOMMEN BEIM BORSIG GRILL ★★★ Pommes frisch aus der Fritteuse ★★★ 
+            Jetzt NEU: Der RINDLING™ — "Hack dir den Hunger weg!" ★★★ 
+            Jessica kommt morgen bestimmt zur Arbeit ★★★
+            Bratfett Becker — Ihr Vertrauenspartner für Bratfett ★★★
+          </div>
+        </div>
+        <div class="retro-header-inner">
+          <div class="retro-header-pre">~*~ Herzlich Willkommen bei ~*~</div>
+          <h1 class="retro-header-title">BORSIG GRILL</h1>
+          <div class="retro-header-address">★ Borsig Platz 5 · 44145 Dortmund ★</div>
+          <div class="retro-header-slogan">
+            „Hier schmeckt's wie bei Muttern — wenn Muttern in Bratfett frittiert."
+          </div>
+        </div>
+      </div>
+
+      <!-- MAIN BODY -->
+      <div class="retro-body">
+
+        <!-- WhatsApp Banner -->
+        <div class="retro-banner" id="waBanner">
+          <div class="retro-banner-title">
+            <span class="retro-blink">📱</span>
+            NEU!!! KULINARISCHE WHATSAPP GRUPPE
+            <span class="retro-blink">📱</span>
+          </div>
+          <div class="retro-banner-text">
+            Jeden Montag das <b>Mittagsmenü der Woche</b> direkt aufs Handy!!!<br>
+            Einfach "BRATFETT" an 0172-XXXXXXX schicken!
+          </div>
+          <button class="retro-btn" onclick="toggleWA()">▶ Mehr Infos ◀</button>
+          <div class="retro-wa-details" id="waDetails" style="display: none;">
+            <b>So funktioniert's:</b><br>
+            1. Schreib "BRATFETT" an unsere Nummer<br>
+            2. Ute oder Babsi fügen dich hinzu (kann dauern)<br>
+            3. Jeden Montag kommt das Menü der Woche<br>
+            4. Manchmal auch Fotos von Utes Katze<br>
+            <br><i>Hinweis: Jessica Sabrina wurde aus der Gruppe entfernt.</i>
+          </div>
+        </div>
+
+        <!-- Under construction -->
+        <div class="retro-construction">
+          🚧 Achtung: Webseite wird gerade von Jessicas Cousine aktualisiert 🚧
+        </div>
+
+        <!-- TABLE LAYOUT -->
+        <table class="retro-layout">
+          <tr>
+            <!-- ===== SIDEBAR ===== -->
+            <td class="retro-sidebar">
+              <div class="retro-sidebar-header">Navigation</div>
+
+              <a href="#team" class="retro-nav-link">▸ Das Team</a>
+              <a href="#karte" class="retro-nav-link">▸ Speisenkarte</a>
+              <a href="#rindling" class="retro-nav-link">▸ Der Rindling™</a>
+              <a href="#presse" class="retro-nav-link">▸ Aus der Presse</a>
+              <a href="#galerie" class="retro-nav-link">▸ Galerie</a>
+              <a href="#gaestebuch" class="retro-nav-link">▸ Gästebuch</a>
+
+              <!-- Besucherzähler -->
+              <div class="retro-counter-box">
+                <div class="retro-counter-label">Besucherzähler</div>
+                <div class="retro-counter-number" id="besucherCount">4823</div>
+                <div class="retro-counter-since">seit 14.03.2002</div>
+              </div>
+
+              <!-- Bratfett Becker Partner -->
+              <div class="retro-partner-box">
+                <div class="retro-partner-label">PARTNER:</div>
+                <img src="images/bratfett-becker-werbeschild.jpeg" alt="Bratfett Becker Werbeschild" class="retro-partner-img">
+                <div class="retro-partner-name">Bratfett Becker</div>
+                <div class="retro-partner-slogan">"Das klisiet lecker!"</div>
+              </div>
+
+              <!-- Webring -->
+              <div class="retro-webring">
+                <b>🔗 Dortmunder Gastronomie Webring</b>
+                <div class="retro-webring-nav">
+                  <span class="retro-link">← Zurück</span> |
+                  <span class="retro-link">Weiter →</span>
+                </div>
+              </div>
+            </td>
+
+            <!-- ===== MAIN CONTENT ===== -->
+            <td class="retro-main">
+
+              <!-- TEAM -->
+              <div class="retro-section-head" id="team">Unser Team</div>
+
+              <div class="retro-team-grid">
+                <div class="retro-team-card">
+                  <img src="images/babsiundute.jpeg" alt="Babsi und Ute" class="retro-team-img">
+                  <div class="retro-team-name">Ute &amp; Babsi</div>
+                  <div class="retro-team-desc">Die Chefinnen vom Borsig Grill. Ute (rechts) mit der pinken Strähne. Babsi (links) — Ex-Bardame, Solarium-Legende.</div>
+                </div>
+              </div>
+
+              <!-- Babsi jung -->
+              <div class="retro-funfact">
+                <img src="images/diejungebabsi.jpeg" alt="Die junge Babsi" class="retro-funfact-img">
+                <div>
+                  <b>Babsi Ende der 90er</b> — Frisch von den Kölner Ringen. Einziges Hobby: Solarium.
+                  1994 zur besten Bar-Dame Kölns gekürt (Blitz-Iloli Nachtclub-Awards).
+                </div>
+              </div>
+
+              <!-- Jessica Warning -->
+              <div class="retro-warning">
+                <b>⚠️ Hinweis:</b> Jessica Sabrina Pesch ist offiziell Teil des Teams,
+                ist aber noch nie zur Arbeit erschienen.
+                Schuldenstand laut Oktavheft: <b>847,50 €</b> (Stand: aktuell)
+              </div>
+
+              <div class="retro-jessica-row">
+                <img src="images/jessicasabrinapesch.jpeg" alt="Jessica Sabrina Pesch" class="retro-jessica-img">
+                <div class="retro-jessica-caption">
+                  Jessica Sabrina Pesch — "StartUp-Gründerin" (ihre Worte, nicht unsere)
+                </div>
+              </div>
+
+
+              <!-- SPEISEKARTE -->
+              <div class="retro-section-head" id="karte">Speisenkarte</div>
+
+              <table class="retro-menu">
+                <thead>
+                  <tr>
+                    <th>Gericht</th>
+                    <th>Preis</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>Currywurst</td><td>4,00 €</td></tr>
+                  <tr><td>Bratwurst</td><td>3,50 €</td></tr>
+                  <tr><td>Pommes frites</td><td>2,50 €</td></tr>
+                  <tr><td>Currywurst mit Pommes</td><td>6,00 €</td></tr>
+                  <tr><td>Schnitzel</td><td>5,50 €</td></tr>
+                  <tr><td>Schnitzel mit Pommes</td><td>7,50 €</td></tr>
+                  <tr><td>Frikadelle</td><td>2,80 €</td></tr>
+                  <tr><td>Hamburger</td><td>3,50 €</td></tr>
+                  <tr><td>Cheeseburger</td><td>4,00 €</td></tr>
+                  <tr><td>Salat</td><td>3,00 €</td></tr>
+                </tbody>
+              </table>
+
+
+              <!-- RINDLING -->
+              <div class="retro-rindling" id="rindling">
+                <img src="images/rindling.jpeg" alt="Der Rindling" class="retro-rindling-img">
+                <div class="retro-rindling-title">🔥 DER RINDLING™ 🔥</div>
+                <div class="retro-rindling-sub">„Hack dir den Hunger weg!"</div>
+                <div class="retro-rindling-desc">
+                  Saftiges Rinderhack im fluffigen Hefeteig<br>
+                  mit der geheimen Borsig-Soße<br>
+                  und 'nem Klacks Salatsalaht
+                </div>
+                <div class="retro-rindling-price">Preis auf Anfrage (frag lieber nicht)</div>
+              </div>
+
+
+              <!-- PRESSE -->
+              <div class="retro-section-head" id="presse">Aus der Presse</div>
+
+              <div class="retro-clipping">
+                <div class="retro-clipping-source">Blitz-Iloli Nachtclub-Awards 1994</div>
+                <div class="retro-clipping-headline">„Babsi Pesch — Beste Bar-Dame Kölns"</div>
+                <div class="retro-clipping-note">(Dieser Ausschnitt ist vergilbt und vollgesogen mit Frittenfett)</div>
+              </div>
+
+              <!-- Prinzessin Barbara -->
+              <div class="retro-clipping" style="transform: rotate(0.8deg);">
+                <img src="images/prinzessinbarbara.jpeg" alt="Prinzessin Barbara" class="retro-clipping-img">
+                <div class="retro-clipping-note">(Ehrenurkunde — verliehen von Bratfett Bäcker, Mainz 1996)</div>
+              </div>
+
+              <!-- Papagei -->
+              <div class="retro-papagei">
+                <b>🦜 Unser Maskottchen:</b> Der Papagei (Stoff-Plastik-Hybrid)<br>
+                Begrüßt jeden Kunden mit einem herzlichen
+                <b class="retro-green">"GUTEN TAG!"</b><br>
+                <i class="retro-muted">(Babsi und Ute finden das seit 20 Jahren lustig und machen jedes Mal mit)</i>
+              </div>
+
+
+              <!-- GALERIE -->
+              <div class="retro-section-head" id="galerie">Galerie</div>
+
+              <div class="retro-gallery">
+                <div class="retro-gallery-item">
+                  <img src="images/borsiggrill-flyer1998.jpeg" alt="Flyer 1998">
+                  <div class="retro-gallery-caption">Der allererste Flyer (ca. 1998)</div>
+                </div>
+                <div class="retro-gallery-item">
+                  <img src="images/borsiggrill-flyer2006.jpeg" alt="Flyer 2006">
+                  <div class="retro-gallery-caption">Flyer 2006 — jetzt mit Speisekarte!</div>
+                </div>
+                <div class="retro-gallery-item">
+                  <img src="images/foodtruck.jpeg" alt="Borsig Grill Foodtruck">
+                  <div class="retro-gallery-caption">Unser Catering-Einsatz. (Es war ein Versehen.)</div>
+                </div>
+              </div>
+
+
+              <!-- GÄSTEBUCH -->
+              <div class="retro-section-head" id="gaestebuch">Gästebuch</div>
+
+              <div class="retro-gb-entry">
+                <div class="retro-gb-meta">
+                  <b class="retro-link">BratfettFan_99</b>
+                  <span class="retro-gb-date">12.08.2003</span>
+                </div>
+                <div>Die BESTEN Pommes in ganz Dortmund!!!!! Das Bratfett is einfach anderst!!!! 5 Sterne!!!!! ☆☆☆☆☆</div>
+              </div>
+
+              <div class="retro-gb-entry retro-gb-alt">
+                <div class="retro-gb-meta">
+                  <b class="retro-link">CurryKing_Borsigplatz</b>
+                  <span class="retro-gb-date">03.11.2003</span>
+                </div>
+                <div>Ute du bist die beste!!! Die Currywurst hat sogar meiner Schwiegermutter geschmeckt und die meckert an ALLEM rum lol</div>
+              </div>
+
+              <div class="retro-gb-entry">
+                <div class="retro-gb-meta">
+                  <b class="retro-link">Jessica_Sabrina_xoxo</b>
+                  <span class="retro-gb-date">14.02.2004</span>
+                </div>
+                <div>mama ich brauch 50€ ruf mich an!!!!!</div>
+              </div>
+
+              <div class="retro-gb-entry retro-gb-alt">
+                <div class="retro-gb-meta">
+                  <b class="retro-link">Babsi_BG</b>
+                  <span class="retro-gb-date">14.02.2004</span>
+                </div>
+                <div>JESSICA DAS IST DAS GÄSTEBUCH UND NICHT WHATSAPP!!! Außerdem bekommst du NICHTS mehr!!!</div>
+              </div>
+
+              <div class="retro-gb-entry">
+                <div class="retro-gb-meta">
+                  <b class="retro-link">Grill_Inspektor</b>
+                  <span class="retro-gb-date">22.06.2004</span>
+                </div>
+                <div>Wer liefert euch eigentlich das Bratfett? Schmeckt... speziell.</div>
+              </div>
+
+              <div class="retro-gb-entry retro-gb-alt">
+                <div class="retro-gb-meta">
+                  <b class="retro-link">DieterK_Bestattungen</b>
+                  <span class="retro-gb-date">01.09.2004</span>
+                </div>
+                <div>Liebe Grüße aus der Nachbarschaft! Bei uns gibt es übrigens Sonderangebote auf Würste UND Särge. Kommt vorbei!</div>
+              </div>
+
+            </td>
+          </tr>
+        </table>
+
+        <!-- RETRO FOOTER -->
+        <div class="retro-footer">
+          <div>© 2002–2004 Borsig Grill · Alle Rechte vorbehalten (lol)</div>
+          <div class="retro-footer-sub">
+            Webdesign: Jessicas Cousine · Optimiert für Internet Explorer 6 · 800x600
+          </div>
+          <div class="retro-footer-sub" style="color: #333;">
+            ★ Bestes Bratfett seit 1987 — Bratfett Becker ★
+          </div>
+        </div>
+      </div>
+
+      <!-- Meta back-link -->
+      <div class="retro-meta-link">
+        ↑ Diese Seite ist Teil des <a href="index.html">Crazy-Town-Universums</a> ↑
+      </div>
+
+    </div>
+  </div>
+
+  <script src="shared.js"></script>
+  <script>
+    // Besucherzähler
+    document.getElementById('besucherCount').textContent = 4823 + Math.floor(Math.random() * 200);
+
+    // WhatsApp toggle
+    function toggleWA() {
+      const d = document.getElementById('waDetails');
+      d.style.display = d.style.display === 'none' ? 'block' : 'none';
+    }
+  </script>
+</body>
+</html>
